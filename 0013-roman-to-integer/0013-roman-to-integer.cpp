@@ -12,17 +12,14 @@ public:
             default: return 0;
         }
     }
-
     int romanToInt(string s) {
         int ans = 0;
-
         for(int i = 0; i < s.length(); i++) {
             if(i + 1 < s.length() && V(s[i]) < V(s[i+1]))
                 ans -= V(s[i]);
             else
                 ans += V(s[i]);
         }
-
         return ans;
     }
 };
