@@ -9,6 +9,7 @@ solving LeetCode problems and documenting my DSA journey in C++
 | [0001-two-sum](https://github.com/riyathakur228/leetcode-cpp/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/riyathakur228/leetcode-cpp/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/riyathakur228/leetcode-cpp/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/riyathakur228/leetcode-cpp/tree/master/0152-maximum-product-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,4 +26,5 @@ solving LeetCode problems and documenting my DSA journey in C++
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/riyathakur228/leetcode-cpp/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/riyathakur228/leetcode-cpp/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
