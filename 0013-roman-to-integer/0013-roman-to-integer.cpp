@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int getValue(char c) {
+    int V(char c) {
         switch(c) {
             case 'I': return 1;
             case 'V': return 5;
@@ -17,10 +17,10 @@ public:
         int ans = 0;
 
         for(int i = 0; i < s.length(); i++) {
-            if(i + 1 < s.length() && getValue(s[i]) < getValue(s[i+1]))
-                ans -= getValue(s[i]);
+            if(i + 1 < s.length() && V(s[i]) < V(s[i+1]))
+                ans -= V(s[i]);
             else
-                ans += getValue(s[i]);
+                ans += V(s[i]);
         }
 
         return ans;
