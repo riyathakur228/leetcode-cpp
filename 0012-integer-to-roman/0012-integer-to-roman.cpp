@@ -15,13 +15,11 @@ public:
         string ans = "";
 
         for (int i = 0; i < 13; i++) {
-
             while (num >= values[i]) {
                 ans += symbols[i];
                 num -= values[i];
             }
         }
-
         return ans;
     }
 };
