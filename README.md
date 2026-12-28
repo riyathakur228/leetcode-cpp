@@ -15,6 +15,7 @@ solving LeetCode problems and documenting my DSA journey in C++
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/riyathakur228/leetcode-cpp/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -32,4 +33,12 @@ solving LeetCode problems and documenting my DSA journey in C++
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/riyathakur228/leetcode-cpp/tree/master/1672-richest-customer-wealth) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
