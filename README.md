@@ -15,6 +15,7 @@ solving LeetCode problems and documenting my DSA journey in C++
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/riyathakur228/leetcode-cpp/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/riyathakur228/leetcode-cpp/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
 ## Bit Manipulation
 |  |
@@ -36,9 +37,11 @@ solving LeetCode problems and documenting my DSA journey in C++
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/riyathakur228/leetcode-cpp/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/riyathakur228/leetcode-cpp/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
