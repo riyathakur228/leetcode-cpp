@@ -21,6 +21,7 @@ solving LeetCode problems and documenting my DSA journey in C++
 |  |
 | ------- |
 | [0136-single-number](https://github.com/riyathakur228/leetcode-cpp/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/riyathakur228/leetcode-cpp/tree/master/0231-power-of-two) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -39,9 +40,14 @@ solving LeetCode problems and documenting my DSA journey in C++
 | ------- |
 | [0012-integer-to-roman](https://github.com/riyathakur228/leetcode-cpp/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
+| [0231-power-of-two](https://github.com/riyathakur228/leetcode-cpp/tree/master/0231-power-of-two) |
 ## String
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/riyathakur228/leetcode-cpp/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/riyathakur228/leetcode-cpp/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
