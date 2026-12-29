@@ -41,6 +41,7 @@ solving LeetCode problems and documenting my DSA journey in C++
 | [0012-integer-to-roman](https://github.com/riyathakur228/leetcode-cpp/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/riyathakur228/leetcode-cpp/tree/master/0013-roman-to-integer) |
 | [0231-power-of-two](https://github.com/riyathakur228/leetcode-cpp/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/riyathakur228/leetcode-cpp/tree/master/0326-power-of-three) |
 ## String
 |  |
 | ------- |
@@ -50,4 +51,5 @@ solving LeetCode problems and documenting my DSA journey in C++
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/riyathakur228/leetcode-cpp/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/riyathakur228/leetcode-cpp/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
